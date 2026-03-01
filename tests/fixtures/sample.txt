@@ -1,0 +1,32 @@
+Transformer Architecture
+
+The Transformer architecture, introduced in "Attention Is All You Need" (Vaswani et al., 2017),
+revolutionized natural language processing by replacing recurrent layers with self-attention mechanisms.
+
+Key Components:
+1. Self-Attention: Allows the model to weigh the importance of different words in a sequence.
+2. Multi-Head Attention: Runs multiple attention functions in parallel to capture different patterns.
+3. Positional Encoding: Injects information about token positions since the model has no recurrence.
+4. Feed-Forward Network: Applied position-wise after each attention layer.
+5. Layer Normalization: Stabilizes training in deep networks.
+
+The Transformer processes sequences in parallel, unlike RNNs which process sequentially.
+This parallelism makes training significantly faster on modern GPU hardware.
+
+Applications:
+- Machine translation (the original use case)
+- Text generation (GPT family)
+- Text understanding (BERT family)
+- Code generation (Codex, Code Llama)
+- Multimodal tasks (CLIP, Flamingo)
+
+Limitations:
+- Quadratic attention complexity with sequence length
+- Large memory requirements
+- Need for large training datasets
+- Difficulty with very long contexts (though addressed by variants)
+
+References:
+- Vaswani et al. (2017), "Attention Is All You Need", NeurIPS
+- Devlin et al. (2018), "BERT: Pre-training of Deep Bidirectional Transformers"
+- Brown et al. (2020), "Language Models are Few-Shot Learners" (GPT-3)
